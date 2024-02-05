@@ -9,6 +9,11 @@ Redesign je visitekaartje met NodeJS.
 * [Testen](https://github.com/lisagjh/connect-your-tribe-profile-card/wiki/Testen)
 
 
+### Andere pages
+
+* [Werklog](https://github.com/lisagjh/connect-your-tribe-profile-card/wiki/Werklog)
+
+
 ### DOD's
 
 - [ ] Visitekaartje gemaakt met Node
