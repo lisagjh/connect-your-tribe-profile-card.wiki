@@ -2,6 +2,11 @@ Redesign je visitekaartje met NodeJS.
 
 ## DLC
 
+* [Analyseren](https://github.com/lisagjh/connect-your-tribe-profile-card/wiki/Analyseren)
+* [Ontwerpen](https://github.com/lisagjh/connect-your-tribe-profile-card/wiki/Ontwerpen)
+* [Bouwen](https://github.com/lisagjh/connect-your-tribe-profile-card/wiki/Bouwen)
+* [Integreren](https://github.com/lisagjh/connect-your-tribe-profile-card/wiki/Integreren)
+* [Testen](https://github.com/lisagjh/connect-your-tribe-profile-card/wiki/Testen)
 
 
 ### DOD's
