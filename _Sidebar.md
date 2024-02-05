@@ -1,6 +1,6 @@
 # Home 🏠
  
-> [📦 Inhoud]()
+> [📦 sprint overview](https://github.com/lisagjh/connect-your-tribe-profile-card/wiki/)
  
 ## Development Lifecycle 🌿
  
