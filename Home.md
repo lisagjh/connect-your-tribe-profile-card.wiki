@@ -12,7 +12,7 @@ Redesign je visitekaartje met NodeJS.
 ### Andere pages
 
 * [Werklog](https://github.com/lisagjh/connect-your-tribe-profile-card/wiki/Werklog)
-
+* [Projectboard](https://github.com/users/lisagjh/projects/4/views/1)
 
 ### DOD's
 
