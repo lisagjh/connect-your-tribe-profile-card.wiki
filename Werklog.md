@@ -7,3 +7,4 @@ het begin is er. Ik ben er nog niet helemaal blij mee, de animatie wil ik er ech
 
 ![ezgif com-crop](https://github.com/lisagjh/connect-your-tribe-profile-card/assets/131701505/26415c01-3070-4714-abe2-09c14708c017)
 
+Ook kan het ontwerp nog wel een stuk beter.
