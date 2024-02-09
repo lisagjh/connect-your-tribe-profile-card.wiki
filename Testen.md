@@ -23,4 +23,7 @@ Issues die ik heb geschreven:
   * https://github.com/wingsvn/connect-your-tribe-profile-card/issues/created_by/@me
 
 
+Ik heb voor deze issues gekeken naar de html validator, en naar de html, css en js.
+
+
 
